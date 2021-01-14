@@ -18,4 +18,6 @@ When deactivated, the pattern is moved from the Active Patterns box to the Inact
 1. In the schedule box on the My Schedule tab or in the Active Patterns box on the Ideas Box tab, select the pattern you want to deactivate.
 2. At the bottom, tap Deactivate.
 
+![image](https://github.com/olga-demidko/user_assistance/blob/main/TOC.png)
+
 
