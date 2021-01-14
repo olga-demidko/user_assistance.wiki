@@ -1,0 +1,1 @@
+![image](https://github.com/olga-demidko/user_assistance/blob/main/image.png)
