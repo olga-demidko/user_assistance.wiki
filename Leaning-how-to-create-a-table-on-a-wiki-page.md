@@ -8,3 +8,4 @@ The problems that may appear during operation and the guidance for their elimina
 |On PM2100-02, the **Charge** LED blinks.|The battery is discharged.|Turn PM2100-02 off and charge the battery (see “Charging the battery”).|
 |The module provides an error message.|The module is failed.|Contact the manufacturer for repair.|
 
+![image](https://github.com/olga-demidko/user_assistance/blob/main/table.png)
