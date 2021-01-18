@@ -10,4 +10,4 @@ Provide the steps that the users need to follow to accomplish the goal. Include 
 
 
 ## Related topics
-Insert the links to the related cencepr, task, or reference topics 
+Insert the links to the related cencept, task, or reference topics.
